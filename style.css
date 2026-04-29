@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+.background{
+   background-image:url(Img.png) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+/* .container{
+    max-width: 100%;
+    width: 100px;
+   
+} */
+.li{
+color: white;
+font-family: Arial;
+font-weight: 400;
+font-style: Regular;
+font-size: 11.92px;
+line-height: 19.6px;
+letter-spacing: 0%;
+vertical-align: middle;
+text-transform: uppercase;
+padding-top: 10px;
+}
+.header-wrapper{
+    display: flex;
+    padding-top: 50px;
+    padding-left: 60px;
+}
+
+.ol-wrapper{
+    margin-left: 37px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+.section{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 300px;
+     padding-left: 60px;
+}
+.section-launch{
+font-family: Arial;
+font-weight: 400;
+font-style: Regular;
+font-size: 17.19px;
+line-height: 38px;
+letter-spacing: 0%;
+vertical-align: middle;
+text-transform: uppercase;
+color: #fff;
+}
+.mission{
+font-family: Arial;
+font-weight: 400;
+font-style: Regular;
+font-size: 41.06px;
+line-height: 48px;
+letter-spacing: 0%;
+vertical-align: middle;
+text-transform: uppercase;
+color: #fff;
+}
+.watch{
+    width: 130px;
+    border: 2px solid #fff;
+    background-color: transparent;
+    color: #fff;
+    padding: 10px 42px 10px 42px;
+}
+.bacground-img{
+    background-image: url(./Img\ \(1\).png);
+      background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.main-seciton{
+     display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 350px;
+     padding-left: 60px;
+}
+.main-bg{
+    background-image: url(./Img\ \(2\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.img-bg{
+    background-image: url(./Flight_4_Website_Desktop_3_ef4f400e2d.jpg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.watch-more{
+     width: 164px;
+    border: 2px solid #fff;
+    background-color: transparent;
+    color: #fff;
+    padding: 10px 42px 10px 42px;
+}
+.section-img{
+    background-image: url(./Img\ \(3\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.main-sectionimg{
+    background-image: url(./Img\ \(4\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.fopter{
+    padding: 20px;
+    background-color:black;
+}
+.footer-nav{
+    color: #fff;
+}
+.space-footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
